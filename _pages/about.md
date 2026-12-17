@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "AIDC Vera Rubin Professional Services Team, XIILAB | Executive Director"
+title: "AIDC Vera Rubin Professional Services Team, XIILAB &#124; Executive Director"
 excerpt: "Soonwook Hwang is an Executive Director at XIILAB, where he works on AI data center infrastructure. He previously directed KISTI’s National Supercomputing Center."
 author_profile: true
 redirect_from: 
