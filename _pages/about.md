@@ -1,20 +1,22 @@
 ---
 permalink: /
-title: "Principal Researcher & Former Director General, KISTI <br> Professor, University of Science and Technology"
-excerpt: "About me"
+title: "AIDC Vera Rubin Professional Services Team, XIILAB | Executive Director"
+excerpt: "Soonwook Hwang is an Executive Director at XIILAB, where he works on AI data center infrastructure. He previously directed KISTI’s National Supercomputing Center."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-<br><br>
-Soonwook Hwang is a Principal Researcher and former Director General at the [National Supercomputing Center](https://www.ksc.re.kr/) of the [Korea Institute of Science and Technology Information (KISTI)](https://www.kisti.re.kr/). He is also a Professor at the KISTI school of Data & High Performance Computing Science in the [University of Science and Technology (UST)](https://www.ust.ac.kr/). Dr. Hwang serves as a guest columnist for [Joongdo Daily News](http://www.joongdo.co.kr/), where he has been, since 2019, writing science columns primarily on the topics of Supercomputing, Data and Artificial Intelligence. You can find his op-ed articles [here](https://hwang2006.github.io/year-archive/).
+Soonwook Hwang is an Executive Director on the AIDC Vera Rubin Professional Services Team at [XIILAB](https://xiilab.com/press/14). He joined the company in August 2026 to help deploy an [NVIDIA DGX SuperPOD](https://www.nvidia.com/en-us/data-center/dgx-superpod/) built with Vera Rubin NVL72 systems. He coordinates technical work with NVIDIA engineers and is responsible for validating the system’s performance on large-scale AI workloads.
 
-As Director General of KISTI's National Supercomputing Center, he was in charge of the development of the KISTI-5 supercomputer, Nurion, in partership with Cray and Intel, playing a pivotal role in Nurion debuting the No. 11 spot on the [Top500](https://www.top500.org/) supercomputers list in June, 2018.
+Since 2021, Dr. Hwang has studied how efficiently large language models train across many GPUs. On KISTI’s Hangang supercomputer, he used MLPerf Training benchmarks to evaluate [Llama 2 70B fine-tuning with LoRA](https://github.com/hwang2006/mlperf-training-llama2-lora-on-supercomputer) on up to 256 GPUs and [Llama 3.1 8B pretraining](https://github.com/hwang2006/mlperf-training-llama31-8b-on-supercomputer) on up to 4,096 GPUs.
 
+He shares [code and tutorials on GitHub](https://github.com/hwang2006) for distributed training on supercomputers, including examples of how to use [Slurm](https://slurm.schedmd.com/documentation.html) on [Perlmutter](https://docs.nersc.gov/systems/perlmutter/architecture/) at [NERSC](https://www.nersc.gov/) in the United States.
 
-Since 2021, Dr. Hwang's research focus has been on Natural Language Processing (NLP) and Large Language Model(LLM), and exploring large-scale distributed training practices including pre-training/fine-tuning LLMs on supercomputers, especially on National Supercomputing Facilities including KISTI in Korea and [LBNL/NERSC](https://www.nersc.gov/) in the U.S. For more details on his work, please visit his GitHub repositories [here](https://github.com/hwang2006), which are intended to share and disseminate best practices for Distributed Deep Learning and Generative AI with LLMs on top of supercomputers including [Perlmutter](https://docs.nersc.gov/systems/perlmutter/architecture/) running [SLURM](https://slurm.schedmd.com/documentation.html) as its workload manager. 
+Before joining XIILAB, Dr. Hwang was a principal researcher at the [Korea Institute of Science and Technology Information (KISTI)](https://www.kisti.re.kr/). As Director General of its [National Supercomputing Center](https://www.ksc.re.kr/), he led the deployment of Nurion, Korea’s fifth national supercomputer, in collaboration with Cray and Intel. Nurion ranked 11th worldwide on the [June 2018 TOP500 list](https://top500.org/lists/top500/2018/06/). He also served as a professor in the KISTI School of Data and High Performance Computing Science at the [University of Science and Technology (UST)](https://www.ust.ac.kr/).
+
+He wrote [science columns](https://hwang2006.github.io/year-archive/) on supercomputing, data and AI for [Joongdo Daily News](http://www.joongdo.co.kr/).
 
 He joined KISTI in 2006 as a Chief Architect for Korea's national e-Science project. As Team Leader or Head of Technology Development Department, He led the development and evolution of the [AMGA Metadata catalog software](https://amga.web.cern.ch/amga/) which used to be a *de facto* grid metadata service. AMGA has been used as a metadata service for data analytics in the [Belle II](https://www.belle2.org/) experiment, an international collaboration of about 1,000 scientists in high energy physics hosted by [KEK](https://www.kek.jp/) in Japan, and is currently being phased out as part of a transition to next-generation data management systems. He also led the design and development of the [HTCaaS (High-Throughput Computing as a Service)](http://ec2-35-175-218-207.compute-1.amazonaws.com/htcwiki/), a platform designed to support the execution of [High-Throughput Computing (HTC)](https://en.wikipedia.org/wiki/High-throughput_computing) tasks at scale by efficiently harnessing available computing resources, such as supercomputers, grids, and clouds. There have been around 40 publications about the HTCaaS system in international conferences and journals. 
 
