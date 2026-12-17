@@ -10,9 +10,7 @@ redirect_from:
 
 Soonwook Hwang is an Executive Director on the AIDC Vera Rubin Professional Services Team at [XIILAB](https://xiilab.com/press/14). He joined the company in August 2026 to help deploy an [NVIDIA DGX SuperPOD](https://www.nvidia.com/en-us/data-center/dgx-superpod/) built with Vera Rubin NVL72 systems. He coordinates technical work with NVIDIA engineers and is responsible for validating the system’s performance on large-scale AI workloads.
 
-Since 2021, Dr. Hwang has studied how efficiently large language models train across many GPUs. On KISTI’s [Hangang supercomputer](https://docs-ksc.gitbook.io/hangang-user-guide/system/hangang-system-overview-and-configuration), he used MLPerf Training benchmarks to evaluate [Llama 2 70B fine-tuning with LoRA](https://github.com/hwang2006/mlperf-training-llama2-lora-on-supercomputer) on up to 256 GPUs and [Llama 3.1 8B pretraining](https://github.com/hwang2006/mlperf-training-llama31-8b-on-supercomputer) on up to 4,096 GPUs.
-
-[Hangang MLPerf Training report (PDF)](/files/Hangang_MLPerf_Training_Report_2026.pdf) · December 2026 · 8 pages
+Since 2021, Dr. Hwang has studied how efficiently large language models train across many GPUs. On KISTI’s [Hangang supercomputer](https://docs-ksc.gitbook.io/hangang-user-guide/system/hangang-system-overview-and-configuration), he used MLPerf Training benchmarks to evaluate [Llama 2 70B fine-tuning with LoRA](https://github.com/hwang2006/mlperf-training-llama2-lora-on-supercomputer) on up to 256 GPUs and [Llama 3.1 8B pretraining](https://github.com/hwang2006/mlperf-training-llama31-8b-on-supercomputer) on up to 4,096 GPUs. His [December 2026 report (PDF)](/files/Hangang_MLPerf_Training_Report_2026.pdf) shows how training time varied with GPU count and batch size.
 
 He shares [code and tutorials on GitHub](https://github.com/hwang2006) for distributed training on supercomputers, including examples of how to use [Slurm](https://slurm.schedmd.com/documentation.html) on [Perlmutter](https://docs.nersc.gov/systems/perlmutter/architecture/) at [NERSC](https://www.nersc.gov/) in the United States.
 
